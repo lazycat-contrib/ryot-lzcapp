@@ -24,8 +24,8 @@ services:
         - pg_isready -U postgres
       start_period: 60s
   ryot:
-    # upstream: ignisda/ryot:v10.6.6
-    image: registry.lazycat.cloud/czyt/ignisda/ryot:3e4cb7552a88fb53
+    # upstream: ignisda/ryot:v10.6.7
+    image: registry.lazycat.cloud/czyt/ignisda/ryot:e011e07e5042f009
     environment:
       - TZ=Asia/Shanghai
       - SERVER_ADMIN_ACCESS_TOKEN={{ stable_secret "admin_access_token" }}
